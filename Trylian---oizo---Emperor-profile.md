@@ -56,10 +56,9 @@ Après une année d’entraînement, il brille sur Warsow en 2017, reconnu parmi
 Switch et legacy actuelle : Emperor sur Warfork
 Vers 2017, un screenshot le montre n°1 du serveur classé en Clan Arena avec 1.017k dégâts infligés / 574k reçus, dominant un top 10 féroce (Sylqnn, Jazcash, ou encore la légende Puffdar).
 
-
  ![alt](https://i.imgur.com/sw3N1Y8.png)
-_Classement serveur Clan Arena Warsow 2017_
 
+_Classement serveur Clan Arena Warsow 2017_
 
 Il prolonge l’héritage Warsow dans un écosystème plus stable avec Warfork en 2019.
 En 2025, Trylian reste pilier bénévole de Warfork en tant que Sound Director, aux côtés de sound engineers comme MaxCarnage. Il supervise les mises à jour audio — overhaul total des sons en mars 2021, remplaçant tous les assets pour immersion accrue. Discret IRL, il incarne le dévouement open source : configs téléchargées, démos tutoriels, grind hardcore hérité d’une époque où performance passait avant célébrité.
